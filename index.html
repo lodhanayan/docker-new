@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorry Ashish Sir & Aman Sir</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#fff;
+    font-family:'Segoe UI',sans-serif;
+    padding:20px;
+}
+
+.card {
+    max-width:520px;
+    width:100%;
+    padding:45px 30px;
+    text-align:center;
+    border-radius:25px;
+    background:#fffaff;
+    border:2px solid #f0d9ff;
+    box-shadow:0 12px 40px rgba(130,70,180,.12);
+    animation:appear 1s ease;
+}
+
+.emoji {
+    font-size:85px;
+    margin-bottom:20px;
+    animation:wave 2s infinite;
+}
+
+h1 {
+    font-size:38px;
+    font-weight:800;
+    background:linear-gradient(90deg,#ff416c,#ff9a44,#8e44ad);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    margin-bottom:20px;
+}
+
+.names {
+    font-size:23px;
+    font-weight:bold;
+    color:#2878d0;
+    margin-bottom:25px;
+}
+
+.message {
+    font-size:18px;
+    color:#555;
+    line-height:1.8;
+}
+
+.highlight {
+    font-weight:bold;
+    color:#e84393;
+}
+
+.promise {
+    color:#16a085;
+    font-weight:bold;
+}
+
+@keyframes appear {
+    from {opacity:0;transform:translateY(25px);}
+    to {opacity:1;transform:translateY(0);}
+}
+
+@keyframes wave {
+    0%,100% {transform:rotate(0deg);}
+    25% {transform:rotate(-8deg);}
+    75% {transform:rotate(8deg);}
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+    <div class="emoji">🙏</div>
+
+    <h1>We Are Sorry!</h1>
+
+    <div class="names">
+        Dear, Ashish Sir & Aman Sir ❤️
+    </div>
+
+    <p class="message">
+        We sincerely apologize for the delay in assignments.
+
+        <br><br>
+
+        We promise that
+        <span class="highlight">
+            we will always complete our assignments on time
+        </span>
+        and make sure this doesn't happen again.
+
+        <br><br>
+
+        <span class="promise">
+            Your guidance means a lot to us! ❤️
+        </span>
+    </p>
+</div>
+
+</body>
+</html>

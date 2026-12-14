@@ -1,0 +1,45 @@
+ 1  history
+    2  docker images
+    3  docker ps
+    4  docker rmi de707b1306d4
+    5  docker rmi -f de707b1306d4
+    6  docker ps -a
+    7  docker rm 8fcd41bd9fb6
+    8  docker ps -a
+    9  docker run -d --name firstcontv1 -p 8081:80 nginx:latest
+   10  docker images
+   11  docker exec -it de707b1306d4
+   12  docker exec -it de707b1306d4 bash
+   13  docker images
+   14  docker ps
+   15  docker exec -it a3ff271a68ef bash
+   16  docker run -d --name mozilacont -p 9090:3000 docker pull jlesage/firefox:latest
+   17  docker ps
+   18  docker images
+   19  docker rmi ff6bd2b68a43
+   20  docker ps -a
+   21  docker rm f49a4f1126f4
+   22  docker rmi ff6bd2b68a43
+   23  docker run -d --name mozilacont -p 9090:3000 jlesage/firefox:latest
+   24  docker images
+   25  docker ps
+   26  docker inspect a3ff271a68ef
+   27  docker ps
+   28  docker images
+   29  docker ps -a
+   30  docker rm -f mozilacont
+   31  docker run -d --name mozilacont -p 9090:5800 jlesage/firefox:latest
+   32  docker build -t firstdoc:v1
+   33  docker build --help
+   34  docker build -t firstdoc:v1 .
+   35  docket images
+   36  docker images
+   37  docker run -d --name firstdocv1cont -p 8082:80 firstdoc:v1
+   38  docker rm -f firstdocv1cont
+   39  docker build -t firstdoc:v2 .
+   40  docker run -d --name firstdocv2cont -p 8082:80 firstdoc:v2
+   41  docker rm -f firstdocv2cont
+   42  docker build -t firstdoc:v3 .
+   43  docker run -d --name firstdocv3cont -p 8082:80 firstdoc:v3
+   44  clear
+   45  history
