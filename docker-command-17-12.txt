@@ -1,0 +1,30 @@
+    1  cd basic-inline
+    2  docker images
+    3  docker ps -a 
+    4  docker rmi 2db0315a431e
+    5  docker images
+    6  docker ps -a 
+    7  docker run -d --name firstinline -p 8081:80 nginx:latest
+    8  docker ps -a
+    9  docker images
+   10  docker exec -it 30341f0ec887
+   11  docker exec -it 30341f0ec887 bash
+   12  docker ps
+   13  docker commit 30341f0ec887 firstimagecont:v1
+   14  ls
+   15  docker images
+   16  docker rm 30341f0ec887
+   17  docker rm 30341f0ec887 --force
+   18  docker images
+   19  docker run -d --name fromcustomimage -p 8082:80 b9a13d3e85b3
+   20  docker ps
+   21  docker exec -it d3f5f2f77961
+   22  docker exec -it d3f5f2f77961 bash
+   23  history
+   24  history > ../docker-command-16-12.txt
+   25  cd ..
+   26  git status
+   27  history
+   28  history > ../docker-command-17-12.txt
+   29  git status
+   30  history > docker-command-17-12.txt
